@@ -1,0 +1,6 @@
+{
+  "name": "deadlock-ads",
+  "version": "1.0.0",
+  "main": "ad-server.js",
+  "scripts": { "start": "node ad-server.js" }
+}
